@@ -87,14 +87,21 @@ export const LOCATIONS: readonly RestaurantLocation[] = [
     orderUrl: ORDER_URL_SEA_POINT,
     hours: [
       {
-        days: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday'],
-        opens: '12:00',
-        closes: '21:00',
-      },
-      {
-        days: ['Friday', 'Saturday'],
+        days: [
+          'Monday',
+          'Tuesday',
+          'Wednesday',
+          'Thursday',
+          'Friday',
+          'Saturday',
+        ],
         opens: '12:00',
         closes: '22:00',
+      },
+      {
+        days: ['Sunday'],
+        opens: '12:00',
+        closes: '21:00',
       },
     ],
   },

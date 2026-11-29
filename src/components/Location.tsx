@@ -27,8 +27,8 @@ export default function Location() {
             email="hellocpt@alfipizza.co.za"
             mapSrc={CAPE_TOWN_MAP}
             hoursBlocks={[
-              { days: 'Sunday – Thursday', dinnerClose: '21:00' },
-              { days: 'Friday – Saturday', dinnerClose: '22:00' },
+              { days: 'Monday – Saturday', dinnerClose: '22:00' },
+              { days: 'Sunday', dinnerClose: '21:00' },
             ]}
           />
 
